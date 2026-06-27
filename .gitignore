@@ -134,3 +134,14 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# SEO Auditor - project specific
+.venv/
+__pycache__/
+*.pyc
+scripts/
+.opencode/skills/
+.opencode/agents/
+.opencode/plans/
+google-api.json
+backlinks-api.json

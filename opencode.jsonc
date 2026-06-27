@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "seo": {
+      "description": "SEO orchestrator. Full site audits, technical SEO, schema, content quality (E-E-A-T), GEO/AI search, local SEO, backlinks, semantic clustering, SXO, drift monitoring, e-commerce SEO, hreflang, Google APIs, and strategic planning. Detects SaaS, e-commerce, local, publisher, agency.",
+      "mode": "primary",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "temperature": 0.1,
+      "steps": 50,
+      "permission": {
+        "bash": "allow",
+        "edit": "allow",
+        "glob": "allow",
+        "grep": "allow",
+        "read": "allow",
+        "task": "allow",
+        "webfetch": "allow",
+        "websearch": "allow"
+      },
+      "prompt": "{file:./CLAUDE.md}"
+    }
+  }
+}
